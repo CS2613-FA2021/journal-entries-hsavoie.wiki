@@ -56,10 +56,13 @@ All of these loops can become nested loops.
 
 ### Data Structure
 ***
+Python has both built-in data structures and user-defined data structures. The built in structures were mentioned in section 1. Variables. These include lists, dictionary, tuple, and set. User-defined data structures can be our Stack and Queue, linked lists, trees, and so on.
+https://www.edureka.co/blog/data-structures-in-python/#datastructure
 
 
 ### Built-In Functions
 ***
+To add to Python's built-in features, on top of data structures, Python also has built-in functions. View [Python Built-in Functions](https://docs.python.org/3/library/functions.html) to access all built in functions accessible, and their purpose.
 
 ### Additional Libraries
 ***
@@ -103,15 +106,4 @@ All of these loops can become nested loops.
 
 ### Personal Opinions
 ***
-
-
-
-### Best Targeted Programmers
-***
-
-
-
-### Helpful Resources
-***
-
-
+Personally, I think Python is the best introductory language to teach to someone who knows nothing about the idea of programming. Programming is a tricky concept to wrap one's head around if it is completely foreign to them. Python seems to follow the easiest syntax, in that's very "English", and in comparison to java, you don't need to remember the semi colon after every line. It is easy to read and clear to understand so a newbie will probably find it more straight forward at first glance.
