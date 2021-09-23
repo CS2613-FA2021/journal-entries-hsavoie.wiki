@@ -37,7 +37,69 @@ ELSE: if the first condition isn't true, we can provide a follow up condition fo
 
 ELIF: elif is the way we word "else if" in Python, meaning if there are multiple alternative cases than our original if case 1, else case 2. The elif statement is used to support nested conditional statements.
 
-Similar to nested if statements, we have switch cases in Python. This occurs when we have one argument in place with multiple sub cases/scenarios. We code such as 
+Similar to nested if statements, we have switch cases in Python. This occurs when we have one argument in place with multiple sub cases/scenarios. We code such as https://www.guru99.com/if-loop-python-conditional-structures.html#7
 
 ### Loops
 ***
+
+
+### Data Structure
+***
+
+### Built-In Functions
+***
+
+### Additional Libraries
+***
+
+
+
+### Language's Orientation
+***
+
+
+
+### Passing Variables
+***
+
+
+
+### Polymorphism Capability
+***
+
+
+
+### Languages Purpose
+***
+
+
+
+### Compilation Process
+***
+
+
+
+### Memory Management
+***
+
+
+
+### Language's Compatibility 
+***
+
+
+
+### Personal Opinions
+***
+
+
+
+### Best Targeted Programmers
+***
+
+
+
+### Helpful Resources
+***
+
+
