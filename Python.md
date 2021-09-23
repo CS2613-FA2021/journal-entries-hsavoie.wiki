@@ -17,17 +17,17 @@ The following journal entry is organized as follows:
 > 13. Memory Management
 > 14. Language's Compatibility 
 > 15. Personal Opinions
-> 16. Best Targeted Programmers
-> 17. Helpful Resources
 
 ### Variables
 ***
 Python includes very standard variable types such as strings, integers, floating point values, complex numbers, lists, and Boolean. Additionally, it also provides sequence types like list, tuple and range, and dictionary (mapping type).
 
+In Python you don't need to state the variables data type.
+
 ### Operators
 ***
 This language supports our basic math arithmetic functions:
-**+, -, *, /, >, <**, along with **%**, ** (exponents), **//** (floor division).
+(ADD PICTURES https://www.w3schools.com/python/python_operators.asp)
 
 ### Conditionals
 ***
@@ -35,16 +35,28 @@ IF: Python supports if statements, meaning **if** a certain condition applies, c
 
 ELSE: if the first condition isn't true, we can provide a follow up condition for otherwise. 
 
-ELIF: elif is the way we word "else if" in Python, meaning if there are multiple alternative cases than our original if case 1, else case 2. The elif statement is used to support nested conditional statements.
+ELIF: elif is the way we phrase "else if" in Python, meaning if there are multiple alternative cases than our original if case 1, else case 2. The elif statement is used to support nested conditional statements.
 
-Similar to nested if statements, we have switch cases in Python. This occurs when we have one argument in place with multiple sub cases/scenarios. We code such as https://www.guru99.com/if-loop-python-conditional-structures.html#7
+Similar to nested if statements, we have switch cases in Python. This occurs when we have one argument in place with multiple sub cases/scenarios. 
+(ADD PICTURE: https://www.guru99.com/if-loop-python-conditional-structures.html#7 https://hackaday.com/2021/04/02/python-will-soon-support-switch-statements/
 
 ### Loops
 ***
+1. For: for loops typically run off a range (ie for X = 1 to 100, do the following), which is helpful in Python as mentioned earlier Python has a range data type. 
+(ADD PICTURE https://www.w3schools.com/python/python_for_loops.asp
+
+2. While: while loops run until the condition to loop is no longer true. 
+(ADD PICTURE WITH EX)
+
+3. Do: do loops can loop while too, and it can loop until. 
+(ADD PIC https://en.wikibooks.org/wiki/Visual_Basic/Loops#For..Next_Loops)
+
+All of these loops can become nested loops.
 
 
 ### Data Structure
 ***
+
 
 ### Built-In Functions
 ***
