@@ -22,13 +22,22 @@ The following journal entry is organized as follows:
 
 ### Variables
 ***
-Python includes very standard variable types. It's available types are: 
+Python includes very standard variable types such as strings, integers, floating point values, complex numbers, lists, and Boolean. Additionally, it also provides sequence types like list, tuple and range, and dictionary (mapping type).
 
 ### Operators
 ***
+This language supports our basic math arithmetic functions:
+**+, -, *, /, >, <**, along with **%**, ** (exponents), **//** (floor division).
 
 ### Conditionals
 ***
+IF: Python supports if statements, meaning **if** a certain condition applies, complete the following. In Python, if statements are followed by a colon, then the code inside the statement is indented to the right. 
+
+ELSE: if the first condition isn't true, we can provide a follow up condition for otherwise. 
+
+ELIF: elif is the way we word "else if" in Python, meaning if there are multiple alternative cases than our original if case 1, else case 2. The elif statement is used to support nested conditional statements.
+
+Similar to nested if statements, we have switch cases in Python. This occurs when we have one argument in place with multiple sub cases/scenarios. We code such as 
 
 ### Loops
 ***
