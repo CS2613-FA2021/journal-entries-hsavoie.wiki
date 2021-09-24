@@ -66,12 +66,16 @@ To add to Python's built-in features, on top of data structures, Python also has
 
 ### Additional Libraries
 ***
+Python contains many helpful additional libraries. Some of those that stuck out to me are:
+1.**NumPy**: NumPy extends our Python programs math arithmetics to include random number generator, linear algebra routines, and more high-level mathematical functions.
+2. **Matplotlib**: this library is a plotting library for Python. Great for graphs.
+3. **Pygame**: this library is designed for developing video games. Pygame includes computer graphics and sound libraries.
 
-
+To visit more important libraries, check [this link](https://data-flair.training/blogs/python-libraries/) out. 
 
 ### Language's Orientation
 ***
-
+Although Python supports both object-oriented programming and functional programing, it is said to be known as an object-oriented language. This meaning basically everything within in the language is an object. Python can support functional programming techniques, however Python programmers seem to agree that Python does not demonstrate these practices the best. 
 
 
 ### Passing Variables
