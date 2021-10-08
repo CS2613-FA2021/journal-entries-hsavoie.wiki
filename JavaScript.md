@@ -11,4 +11,4 @@ Similar to python, the variable's datatype does not have to be stated when intro
 
 ### Arithmetic
 ***
-JavaScript supports basic math arithmetic such as 
+JavaScript supports basic math arithmetic such as:
