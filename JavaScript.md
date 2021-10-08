@@ -3,6 +3,9 @@
 ***
 The following journal entry is organized as follows:
 > 1. Variables
+> 2. Arithmetic
+> 3. Syntax
+> 4. Conditional Statements and Loops
 
 ### Variables
 ***
@@ -12,3 +15,15 @@ Similar to python, the variable's datatype does not have to be stated when intro
 ### Arithmetic
 ***
 JavaScript supports basic math arithmetic such as:
+![](hsavoie-images/math%20arithmetic.PNG)
+
+### Syntax
+***
+Every line in JS must finish with a semi colon, ';'. All strings are places in between double quotation marks - example: s = "string". JS comments are the same as java, which is by using two slashes, '//', or '/*' to start and '*/' to end. The syntax for defining a function is also the same as java:
+(I will insert an image example once I figure out how to input images properly)
+
+### Conditional Statements and Loops
+***
+Again, like Java, JS supports if, else, else if and switch statements the same way. For loops, JS has while loops, for loops, for in loops and for of loops. 
+(Will add more details once I gain more exposure to for in and for of)
+
