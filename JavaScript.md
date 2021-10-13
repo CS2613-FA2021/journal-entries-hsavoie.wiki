@@ -6,6 +6,7 @@ The following journal entry is organized as follows:
 > 2. Arithmetic
 > 3. Syntax
 > 4. Conditional Statements and Loops
+> 5. Data Structures
 
 ### Variables
 ***
@@ -26,4 +27,13 @@ Every line in JS must finish with a semi colon, ';'. All strings are places in b
 ***
 Again, like Java, JS supports if, else, else if and switch statements the same way. For loops, JS has while loops, for loops, for in loops and for of loops. 
 (Will add more details once I gain more exposure to for in and for of)
+
+### Data Structures
+***
+A few known Javascript data structures are: arrays, queues, linked list, and trees, which have all been previewed in Java courses prior. They have the same implementation structure.
+
+### Built-in Functions
+***
+[List of built-in functions](https://www.tutorialspoint.com/javascript/javascript_builtin_functions.htm) divided based off category.
+
 
