@@ -8,6 +8,7 @@ The following journal entry is organized as follows:
 > 4. Conditional Statements and Loops
 > 5. Data Structures
 > 6. Inheritance
+> 7. Built-In Functions
 
 ### Variables
 ***
@@ -41,3 +42,7 @@ A few known Javascript data structures are: arrays, queues, linked list, and tre
 ### Inheritance
 ***
 You can extend classes into other classes. This is accomplished by including the term "extends". For example: you can create a Person object in one file, then another file create a Student object. A Student is a person, therefore includes all the same attributes as a Person object with some extra added on. In your Student, when you claim "class Student" you will follow it by "extends Person". One you have extended a new class to contain attributes from another, you save yourself redundancy as you can use the term "super" to extend all the same work from the other class to your new one.
+
+### Built-In Functions
+***
+One useful built-in function is the split string. By using the function .split(), you can break a string up into individual pieces. Reference: https://www.javascripttutorial.net/javascript-string-split/
