@@ -27,7 +27,7 @@ Every line in JS must finish with a semi colon, ';'. All strings are places in b
 
 ### Conditional Statements and Loops
 ***
-Again, like Java, JS supports if, else, else if and switch statements the same way. For loops, JS has while loops, for loops, for in loops and for of loops. 
+Again, like Java, JS supports if, else, else if and switch statements the same way. For loops, JS has while loops, for loops, for in loops and for of loops. I've noticed that you need to have three equal signs, ===, for stating "if X equals Y", and two equal signs with an exclamation mark, !==, for not equals.
 (Will add more details once I gain more exposure to for in and for of)
 
 ### Data Structures
