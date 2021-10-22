@@ -9,6 +9,12 @@ The following journal entry is organized as follows:
 > 5. Data Structures
 > 6. Inheritance
 > 7. Built-In Functions
+> 8. Objects
+> 9. Anonymous Functions
+> 10. Modules
+> 11. Asynchronous Programming
+> 12. HTTP Requests
+> 13. Testing
 
 ### Variables
 ***
@@ -34,11 +40,6 @@ Again, like Java, JS supports if, else, else if and switch statements the same w
 ***
 A few known Javascript data structures are: arrays, queues, linked list, and trees, which have all been previewed in Java courses prior. They have the same implementation structure.
 
-### Built-in Functions
-***
-[List of built-in functions](https://www.tutorialspoint.com/javascript/javascript_builtin_functions.htm) divided based off category.
-
-
 ### Inheritance
 ***
 You can extend classes into other classes. This is accomplished by including the term "extends". For example: you can create a Person object in one file, then another file create a Student object. A Student is a person, therefore includes all the same attributes as a Person object with some extra added on. In your Student, when you claim "class Student" you will follow it by "extends Person". One you have extended a new class to contain attributes from another, you save yourself redundancy as you can use the term "super" to extend all the same work from the other class to your new one.
@@ -46,3 +47,25 @@ You can extend classes into other classes. This is accomplished by including the
 ### Built-In Functions
 ***
 One useful built-in function is the split string. By using the function .split(), you can break a string up into individual pieces. Reference: https://www.javascripttutorial.net/javascript-string-split/
+[List of built-in functions](https://www.tutorialspoint.com/javascript/javascript_builtin_functions.htm) divided based off category.
+
+### Objects
+***
+In JavaScript, almost everything is an object. You can create your own objects too. [Creating Objects](https://www.freecodecamp.org/news/a-complete-guide-to-creating-objects-in-javascript-b0e2450655e8/)
+
+### Anonymous Functions
+***
+Functions without names
+[Reference](https://www.javascripttutorial.net/javascript-anonymous-functions/)
+
+### Modules
+***
+
+### Asynchronous Programming
+***
+
+### HTTP Request
+***
+### Testing
+
+
