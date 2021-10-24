@@ -15,10 +15,12 @@ The following journal entry is organized as follows:
 > 11. Asynchronous Programming
 > 12. HTTP Requests
 > 13. Testing
+> 14. References
 
 ### Variables
 ***
 Variables in JavaScript are defined by the term 'var'. You use an equal sign, =, to assign it a value. Variables could also be assigned by using the term 'let', however when you 'let' a variable equal something, you cannot change in later in your program. 
+Another way to identify a variable is by the term 'const', which again these defined variables cannot be redeclared.
 Similar to python, the variable's datatype does not have to be stated when introducing it. A variable could be a numeric value, a string, true or false(boolean), or an object. 
 
 ### Arithmetic
@@ -34,7 +36,6 @@ Every line in JS must finish with a semi colon, ';'. All strings are places in b
 ### Conditional Statements and Loops
 ***
 Again, like Java, JS supports if, else, else if and switch statements the same way. For loops, JS has while loops, for loops, for in loops and for of loops. I've noticed that you need to have three equal signs, ===, for stating "if X equals Y", and two equal signs with an exclamation mark, !==, for not equals.
-(Will add more details once I gain more exposure to for in and for of)
 
 ### Data Structures
 ***
@@ -46,26 +47,52 @@ You can extend classes into other classes. This is accomplished by including the
 
 ### Built-In Functions
 ***
-One useful built-in function is the split string. By using the function .split(), you can break a string up into individual pieces. Reference: https://www.javascripttutorial.net/javascript-string-split/
-[List of built-in functions](https://www.tutorialspoint.com/javascript/javascript_builtin_functions.htm) divided based off category.
+One useful built-in function is the split string. By using the function .split(), you can break a string up into individual pieces.
+
+Reference: https://www.javascripttutorial.net/javascript-string-split/
+
+To view more, here is a [list of built-in functions](https://www.tutorialspoint.com/javascript/javascript_builtin_functions.htm) divided based off their category.
 
 ### Objects
 ***
-In JavaScript, almost everything is an object. You can create your own objects too. [Creating Objects](https://www.freecodecamp.org/news/a-complete-guide-to-creating-objects-in-javascript-b0e2450655e8/)
+In JavaScript, almost everything is an object. You can create your own objects too. There are multiple ways to create an object in JS. The 5 main ones are:
+1. Object literals 
+2. Using object.create() 
+3. Using function with the key word new 
+4. Creating a factory function with closures
+5. Using JavaScript classes
+
+This [video](https://www.youtube.com/watch?v=UrM9xgPxq1E) demonstrates each of the 5 ways listed above.
+
+Another reference for is available [here](https://www.freecodecamp.org/news/a-complete-guide-to-creating-objects-in-javascript-b0e2450655e8/).
 
 ### Anonymous Functions
 ***
-Functions without names
+JavaScript allows for anonymous functions, which refers to functions without names. An example of a format for identifying an anonymous function is by having const x = function(){, then in your parenthesis, you include what you want the function to do. So this is formatted the same way as any normal function. 
+
+When we want to call the anonymous function, you make use of the variable. In the example I gave above, you would simply state 'x()' and fill in the parentheses. 
+
+A good rule of thumb is if you're planning on using the function multiple times, you may want to name it. But, anonymous functions are simple and convenient for functions you only use once.
+
+Slightly off topic, but if you scroll down on [this page](https://en.wikipedia.org/wiki/Anonymous_function#List_of_languages) to "List of languages", you will see the list of languages that support anonymous functions. I honestly did not know this was a thing until right now and it was interesting to see how this is supported in other languages I am familiar with, yet have never made use of.
+
 [Reference](https://www.javascripttutorial.net/javascript-anonymous-functions/)
 
 ### Modules
 ***
+You can turn your JS files into modules by exporting it, which allows other programs to import it. Modules are independent and reusable pieces of code. They are created by splitting your larger program into smaller logical parts (or dependencies). To interchange functionalities between your JavaScript modules, you use the import and export keywords. These are great for splitting your applications logic into smaller pieces.
+
+[Helpful Module Cheatsheet](https://www.samanthaming.com/tidbits/79-module-cheatsheet/)
 
 ### Asynchronous Programming
 ***
 
 ### HTTP Request
 ***
-### Testing
 
+### Testing
+***
+
+### References
+***
 
