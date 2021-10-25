@@ -1,3 +1,5 @@
+![JS LOGO](https://user-images.githubusercontent.com/43451030/138764816-f99583da-480a-4c26-9194-9bb151c8f5a3.png)
+
 ### **Introduction**
 
 ***
@@ -23,21 +25,24 @@ The following journal entry is organized as follows:
 ***
 Variables in JavaScript are defined by the term 'var'. You use an equal sign, =, to assign it a value. Variables could also be assigned by using the term 'let', however when you 'let' a variable equal something, you cannot change in later in your program. 
 Another way to identify a variable is by the term 'const', which again these defined variables cannot be redeclared.
+
+<img width="200" alt="variables" src="https://user-images.githubusercontent.com/43451030/138765620-1ba64fc5-0cff-4d07-ad7d-e9bd7924f1ad.PNG">
+
 Similar to python, the variable's datatype does not have to be stated when introducing it. A variable could be a numeric value, a string, true or false(boolean), or an object. 
 
 ### Arithmetic
 ***
 JavaScript supports basic math arithmetic such as:
-* Addition/Subtraction
-* Multiplication/Division
-* Modulus 
-* Exponentiation
+<img width="349" alt="math arithmetic" src="https://user-images.githubusercontent.com/43451030/138764475-cd64684a-9562-49aa-a640-c1901ee2678b.PNG">
 
 [Source](https://www.w3schools.com/js/js_arithmetic.asp)
 
 ### Syntax
 ***
 Every line in JS must finish with a semi colon, ';'. All strings are places in between double quotation marks - example: s = "string". JS comments are the same as java, which is by using two slashes, '//', or '/*' to start and '*/' to end. The syntax for defining a function is also the same as java.
+
+<img width="240" alt="syntax" src="https://user-images.githubusercontent.com/43451030/138766132-bf4ae9d3-94d4-4f73-b5f2-3bcd4ccdbf20.PNG">
+
 
 ### Conditional Statements and Loops
 ***
@@ -49,7 +54,9 @@ A few known Javascript data structures are: arrays, queues, linked list, and tre
 
 ### Inheritance
 ***
-You can extend classes into other classes. This is accomplished by including the term "extends". For example: you can create a Person object in one file, then another file create a Student object. A Student is a person, therefore includes all the same attributes as a Person object with some extra added on. In your Student, when you claim "class Student" you will follow it by "extends Person". One you have extended a new class to contain attributes from another, you save yourself redundancy as you can use the term "super" to extend all the same work from the other class to your new one.
+
+<img width="127" alt="Inheritence" src="https://user-images.githubusercontent.com/43451030/138767584-e044806b-4208-48ae-8a2a-5e31906f4cd5.PNG">You can extend classes into other classes. This is accomplished by including the term "extends". For example: you can create a Person object in one file, then another file create a Student object. A Student is a person, therefore includes all the same attributes as a Person object with some extra added on. In your Student, when you claim "class Student" you will follow it by "extends Person". One you have extended a new class to contain attributes from another, you save yourself redundancy as you can use the term "super" to extend all the same work from the other class to your new one.
+
 
 ### Built-In Functions
 ***
@@ -131,6 +138,8 @@ The top 5 Testing Frame works that came up in my research were
 [Video on Creating Objects](https://www.youtube.com/watch?v=UrM9xgPxq1E)
 
 [Creating Objects](https://www.freecodecamp.org/news/a-complete-guide-to-creating-objects-in-javascript-b0e2450655e8/)
+
+[List of Languages](https://en.wikipedia.org/wiki/Anonymous_function#List_of_languages)
 
 [Anonymous Functions](https://www.javascripttutorial.net/javascript-anonymous-functions/)
 
