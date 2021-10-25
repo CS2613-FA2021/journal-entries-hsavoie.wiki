@@ -33,16 +33,16 @@ Similar to python, the variable's datatype does not have to be stated when intro
 ### Arithmetic
 ***
 JavaScript supports basic math arithmetic such as:
+
 <img width="349" alt="math arithmetic" src="https://user-images.githubusercontent.com/43451030/138764475-cd64684a-9562-49aa-a640-c1901ee2678b.PNG">
 
 [Source](https://www.w3schools.com/js/js_arithmetic.asp)
 
 ### Syntax
 ***
-Every line in JS must finish with a semi colon, ';'. All strings are places in between double quotation marks - example: s = "string". JS comments are the same as java, which is by using two slashes, '//', or '/*' to start and '*/' to end. The syntax for defining a function is also the same as java.
+All strings are places in between double quotation marks - example: s = "string". JS comments are the same as java, which is by using two slashes, '//', or '/*' to start and '*/' to end. The syntax for defining a function is also the same as java.
 
 <img width="240" alt="syntax" src="https://user-images.githubusercontent.com/43451030/138766132-bf4ae9d3-94d4-4f73-b5f2-3bcd4ccdbf20.PNG">
-
 
 ### Conditional Statements and Loops
 ***
@@ -54,9 +54,9 @@ A few known Javascript data structures are: arrays, queues, linked list, and tre
 
 ### Inheritance
 ***
+You can extend classes into other classes. This is accomplished by including the term "extends". For example: you can create a Person object in one file, then another file create a Student object. A Student is a person, therefore includes all the same attributes as a Person object with some extra added on. In your Student, when you claim "class Student" you will follow it by "extends Person". One you have extended a new class to contain attributes from another, you save yourself redundancy as you can use the term "super" to extend all the same work from the other class to your new one.
 
-<img width="127" alt="Inheritence" src="https://user-images.githubusercontent.com/43451030/138767584-e044806b-4208-48ae-8a2a-5e31906f4cd5.PNG">You can extend classes into other classes. This is accomplished by including the term "extends". For example: you can create a Person object in one file, then another file create a Student object. A Student is a person, therefore includes all the same attributes as a Person object with some extra added on. In your Student, when you claim "class Student" you will follow it by "extends Person". One you have extended a new class to contain attributes from another, you save yourself redundancy as you can use the term "super" to extend all the same work from the other class to your new one.
-
+<img width="127" alt="Inheritence" src="https://user-images.githubusercontent.com/43451030/138767584-e044806b-4208-48ae-8a2a-5e31906f4cd5.PNG">
 
 ### Built-In Functions
 ***
@@ -85,6 +85,9 @@ JavaScript allows for anonymous functions, which refers to functions without nam
 
 When we want to call the anonymous function, you make use of the variable. In the example I gave above, you would simply state 'x()' and fill in the parentheses. 
 
+<img width="297" alt="NormalVSAnon" src="https://user-images.githubusercontent.com/43451030/138768262-7c213887-a997-434f-bfa6-728a1e0dc4ea.PNG">
+
+
 A good rule of thumb is if you're planning on using the function multiple times, you may want to name it. But, anonymous functions are simple and convenient for functions you only use once.
 
 Slightly off topic, but if you scroll down on [this page](https://en.wikipedia.org/wiki/Anonymous_function#List_of_languages) to "List of languages", you will see the list of languages that support anonymous functions. I honestly did not know this was a thing until right now and it was interesting to see how this is supported in other languages I am familiar with, yet have never made use of.
@@ -93,7 +96,13 @@ Slightly off topic, but if you scroll down on [this page](https://en.wikipedia.o
 
 ### Supported Paradigm
 ***
-In JavaScript, everything is passed by value. The following screenshot from [javascripttutorial.net](https://www.javascripttutorial.net/javascript-pass-by-value/) explains passing by value very clearly:
+In JavaScript, everything is passed by value. The following url from [javascripttutorial.net](https://www.javascripttutorial.net/javascript-pass-by-value/) explains passing by value very clearly.
+
+JavaScript is a dynamically typed language. A language is dynamically typed if the type is associated with run-time values, and not named variables/fields/etc. Unlike Java itself being statically-typed, JavaScript and Python are both dynamically-typed.
+
+Finally, JavaScript supports both Imperative and Declarative Styles. [This article](https://dzone.com/articles/imperative-vs-declarative-javascript) dives into the details of and their pros and cons.
+
+
 
 ### Modules
 ***
@@ -107,6 +116,13 @@ The concept of asynchronous program is to complete jobs at the same time or in p
 
 The pros to asynchronous programming is it will save time as you are completing multiple tasks at once. This is a familiar concept in one of my other courses, operating systems, referred to as Threading. JavaScript also supports asynchronous programming, in which will result in a faster execution than synchronous.
 
+![synchvsasynch](https://user-images.githubusercontent.com/43451030/138777207-af70f7ce-5790-4b6c-8545-63c9e7c46f78.png)
+
+
+### Memory Management
+***
+JavaScript automatically allocates memory when objects are created. This further implies that this memory is also released (free) when these objects are no longer in use (garbage collection). There is no explicit way to allocate or free memory in JavaScript. We do not need to worry about it :)
+
 ### HTTP Request
 ***
 Although you can make HTTP requests via other languages, JavaScript is commonly known for web development/front end development. HTTP Requests allow us access to resources from a URL. 
@@ -115,6 +131,19 @@ In JavaScript there are a few ways you can achieve an HTTP request. This
 [source](https://www.freecodecamp.org/news/here-is-the-most-popular-ways-to-make-an-http-request-in-javascript-954ce8c95aaa/) goes over some of the ways. 
 
 In question 3, we made use of [Rapid API](https://rapidapi.com/hub) which gives us a bucket of APIs to make use of. 
+
+
+We also have JSON which is a format for storing and transferring data. JSON is often used when data is sent from a server to a web page. We can convert JSON text over to a JavaScript object. 
+
+<img width="636" alt="json" src="https://user-images.githubusercontent.com/43451030/138778425-e8f1011b-085d-4ce7-98cf-89cbe78d725c.PNG">
+
+
+[This page](https://www.w3schools.com/js/js_json.asp) provides an overview of JSON
+
+While [this page](https://medium.com/@punitkmr/difference-between-javascript-object-vs-json-object-80be4bc752c0) compares and contrasts JSON from JS.
+
+
+
 
 ### Testing
 ***
@@ -143,8 +172,14 @@ The top 5 Testing Frame works that came up in my research were
 
 [Anonymous Functions](https://www.javascripttutorial.net/javascript-anonymous-functions/)
 
+[Declarative vs Imperative](https://dzone.com/articles/imperative-vs-declarative-javascript)
+
 [Helpful Module Cheatsheet](https://www.samanthaming.com/tidbits/79-module-cheatsheet/)
 
 [HTTP Requests](https://www.freecodecamp.org/news/here-is-the-most-popular-ways-to-make-an-http-request-in-javascript-954ce8c95aaa/)
+
+[JSON](https://www.w3schools.com/js/js_json.asp)
+
+[JSON VS JS](https://medium.com/@punitkmr/difference-between-javascript-object-vs-json-object-80be4bc752c0) compares and contrasts JSON from JS.
 
 [JS Testing](https://www.browserstack.com/guide/top-javascript-testing-frameworks)
