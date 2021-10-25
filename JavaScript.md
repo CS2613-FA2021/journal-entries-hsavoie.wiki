@@ -26,12 +26,16 @@ Similar to python, the variable's datatype does not have to be stated when intro
 ### Arithmetic
 ***
 JavaScript supports basic math arithmetic such as:
-![](hsavoie-images/math%20arithmetic.PNG)
+* Addition/Subtraction
+* Multiplication/Division
+* Modulus 
+* Exponentiation
+
+[Source](https://www.w3schools.com/js/js_arithmetic.asp)
 
 ### Syntax
 ***
-Every line in JS must finish with a semi colon, ';'. All strings are places in between double quotation marks - example: s = "string". JS comments are the same as java, which is by using two slashes, '//', or '/*' to start and '*/' to end. The syntax for defining a function is also the same as java:
-(I will insert an image example once I figure out how to input images properly)
+Every line in JS must finish with a semi colon, ';'. All strings are places in between double quotation marks - example: s = "string". JS comments are the same as java, which is by using two slashes, '//', or '/*' to start and '*/' to end. The syntax for defining a function is also the same as java.
 
 ### Conditional Statements and Loops
 ***
@@ -86,13 +90,46 @@ You can turn your JS files into modules by exporting it, which allows other prog
 
 ### Asynchronous Programming
 ***
+The concept of asynchronous program is to complete jobs at the same time or in parallel. Contrary to this is synchronous, which we tend to be more familiar with. Synchronous means steps are done one after another.
+
+The pros to asynchronous programming is it will save time as you are completing multiple tasks at once. This is a familiar concept in one of my other courses, operating systems, referred to as Threading. JavaScript also supports asynchronous programming, in which will result in a faster execution than synchronous.
 
 ### HTTP Request
 ***
+Although you can make HTTP requests via other languages, JavaScript is commonly known for web development/front end development. HTTP Requests allow us access to resources from a URL. 
+
+In JavaScript there are a few ways you can achieve an HTTP request. This 
+[source](https://www.freecodecamp.org/news/here-is-the-most-popular-ways-to-make-an-http-request-in-javascript-954ce8c95aaa/) goes over some of the ways. 
+
+In question 3, we made use of [Rapid API](https://rapidapi.com/hub) which gives us a bucket of APIs to make use of. 
 
 ### Testing
 ***
+The top 5 Testing Frame works that came up in my research were 
+1. MochaJS
+2. JEST
+3. Jasmine
+4. Karma
+5. Puppeteer
+
+[This link](https://www.browserstack.com/guide/top-javascript-testing-frameworks) touches on each one and their benefits.
 
 ### References
 ***
+[Arithmetic](https://www.w3schools.com/js/js_arithmetic.asp)
 
+[Split String](https://www.javascripttutorial.net/javascript-string-split/)
+
+[Built-In Functions](https://www.tutorialspoint.com/javascript/javascript_builtin_functions.htm)
+
+[Video on Creating Objects](https://www.youtube.com/watch?v=UrM9xgPxq1E)
+
+[Creating Objects](https://www.freecodecamp.org/news/a-complete-guide-to-creating-objects-in-javascript-b0e2450655e8/)
+
+[Anonymous Functions](https://www.javascripttutorial.net/javascript-anonymous-functions/)
+
+[Helpful Module Cheatsheet](https://www.samanthaming.com/tidbits/79-module-cheatsheet/)
+
+[HTTP Requests](https://www.freecodecamp.org/news/here-is-the-most-popular-ways-to-make-an-http-request-in-javascript-954ce8c95aaa/)
+
+[JS Testing](https://www.browserstack.com/guide/top-javascript-testing-frameworks)
