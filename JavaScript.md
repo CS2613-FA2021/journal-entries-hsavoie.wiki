@@ -11,11 +11,13 @@ The following journal entry is organized as follows:
 > 7. Built-In Functions
 > 8. Objects
 > 9. Anonymous Functions
-> 10. Modules
-> 11. Asynchronous Programming
-> 12. HTTP Requests
-> 13. Testing
-> 14. References
+> 10. Supported Paradigms
+> 11. Modules
+> 12. Asynchronous Programming
+> 13. Memory Management
+> 14. HTTP Requests
+> 15. Testing
+> 16. References
 
 ### Variables
 ***
@@ -81,6 +83,10 @@ A good rule of thumb is if you're planning on using the function multiple times,
 Slightly off topic, but if you scroll down on [this page](https://en.wikipedia.org/wiki/Anonymous_function#List_of_languages) to "List of languages", you will see the list of languages that support anonymous functions. I honestly did not know this was a thing until right now and it was interesting to see how this is supported in other languages I am familiar with, yet have never made use of.
 
 [Reference](https://www.javascripttutorial.net/javascript-anonymous-functions/)
+
+### Supported Paradigm
+***
+In JavaScript, everything is passed by value. The following screenshot from [javascripttutorial.net](https://www.javascripttutorial.net/javascript-pass-by-value/) explains passing by value very clearly:
 
 ### Modules
 ***
