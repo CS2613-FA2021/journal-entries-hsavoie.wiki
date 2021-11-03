@@ -20,12 +20,23 @@ The following journal entry is organized as follows:
 
 ### Variables
 ***
+(define y 4)
+(define listNums (list 1 2 3 4))
+
+Racket values include numbers, booleans, strings and byte strings.
+booleans return #t or #f
+strings: double quotation marks
+
+https://docs.racket-lang.org/guide/Simple_Values.html
 
 ### Arithmetic
 ***
 
+https://download.racket-lang.org/docs/5.0/html/htdp-langs/beginner-abbr-prim-ops.html
+
 ### Syntax
 ***
+the syntax is quite unique, especially compared to other languages such as java and python. harder to read and may look messy.
 
 ### Conditional Statements
 ***
@@ -35,9 +46,14 @@ The following journal entry is organized as follows:
 
 ### Recursion
 ***
+We have seen recursion pretty often throughout the racket assignment questions.
+
+* make a remark on what Connor mentioned about making recursive calls as opposed to using loops
+
 
 ### Built-In Functions/Packages
 ***
+set-remove: takes one list and removes any empties 
 
 ### Anonymous Functions
 ***
@@ -60,6 +76,7 @@ The following journal entry is organized as follows:
 ### Helpful Learning Resources
 ***
 [Video](https://www.youtube.com/watch?v=FoPW4Ji6EAM&ab_channel=colleenlewis)
+[Learn Racket in Y Minutes](https://learnxinyminutes.com/docs/racket/)
 
 ### References
 ***
