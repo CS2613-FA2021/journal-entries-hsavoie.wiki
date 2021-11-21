@@ -1,5 +1,8 @@
 ### **Introduction**
 
+![640px-Racket-logo svg](https://user-images.githubusercontent.com/43451030/142746071-8ccdced0-07a7-44df-89e2-347100b54cfd.png)
+
+
 ***
 The following journal entry is organized as follows:
 > 1. Variables
@@ -49,6 +52,12 @@ And you code these functions as so:
 
 As you can see, you place the operation first, then the numbers.
 In my opinion, I think this is a bit more confusing than how we've dealt with operations in other languages such as Javascript and Python. The syntax in those languages you would read as you would hand write a mathematical operation. 
+
+### Example of Dr. Racket Layout
+***
+
+![example](https://user-images.githubusercontent.com/43451030/142746094-a1e49594-9a89-4c83-8067-60602cc22dfd.png)
+
 
 ### Syntax
 ***
