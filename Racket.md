@@ -9,13 +9,12 @@ The following journal entry is organized as follows:
 > 5. Loops
 > 6. Recursion
 > 7. Built-In Functions/Packages
-> 8. Supported Paradigms
-> 9. XML Parsing
-> 10. Memory Management
-> 11. Command Line Tools
-> 12. Personal Take
-> 13. Helpful Learning Resources
-> 14. References
+> 8. XML Parsing
+> 9. Memory Management
+> 10. Command Line Tools
+> 11. Personal Take
+> 12. Helpful Learning Resources
+> 13. References
 
 ### Variables
 ***
@@ -116,17 +115,26 @@ Here are some examples of other functions:
 * **(char=? char1 char2 ...+)**: compares characters and returns #t if they match
 * **(in-list lst)**: returns a sequence of numbers if they're in a given list
 
-### Supported Paradigms
-***
-
 ### XML Parsing
 ***
 
 ### Memory Management
 ***
+Racket uses both malloc and allocation functions provided by a garbage collector.
+The basic collector allocation functions are:
+* **scheme_malloc** — Allocates collectable memory that may contain pointers to collectable objects
+* **scheme_malloc_atomic** — Allocates collectable memory that does not contain pointers to collectable objects
+* **scheme_malloc_tagged** — Allocates collectable memory that contains a mixture of pointers and atomic data
+* **scheme_malloc_allow_interior** — Allocates an array of pointers with special treatment 
+* **scheme_malloc_atomic_allow_interior** — Allows interior for memory that does not contain pointers
+* **scheme_malloc_uncollectable** — Allocates uncollectable memory that may contain pointers to collectable objects
+
 
 ### Command Line Tools
 ***
+There is a such thing referred to as **raco** when programming in Racket, which ties to the command line.
+
+[Here](https://www.cs.utah.edu/plt/popl16/doc/raco/index.html) is an extended list of options under their categories.
 
 ### Personal Take
 ***
@@ -156,3 +164,4 @@ To sum everything up, I would use just about any other language I know of at the
 
 [Recursion](https://beautifulracket.com/explainer/recursion.html)
 
+[Memory](https://docs.racket-lang.org/inside/im_memoryalloc.html)
