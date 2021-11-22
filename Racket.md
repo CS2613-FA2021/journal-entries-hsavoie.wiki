@@ -12,12 +12,11 @@ The following journal entry is organized as follows:
 > 5. Loops
 > 6. Recursion
 > 7. Built-In Functions/Packages
-> 8. XML Parsing
-> 9. Memory Management
-> 10. Command Line Tools
-> 11. Personal Take
-> 12. Helpful Learning Resources
-> 13. References
+> 8. Memory Management
+> 9. Command Line Tools
+> 10. Personal Take
+> 11. Helpful Learning Resources
+> 12. References
 
 ### Variables
 ***
@@ -123,9 +122,6 @@ Here are some examples of other functions:
 * **(string-length str)**: returns the length of a string
 * **(char=? char1 char2 ...+)**: compares characters and returns #t if they match
 * **(in-list lst)**: returns a sequence of numbers if they're in a given list
-
-### XML Parsing
-***
 
 ### Memory Management
 ***
