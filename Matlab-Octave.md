@@ -178,6 +178,14 @@ MATLAB comes in handy for graphing. Here are some examples of graphs you can mak
 
 ### Matrices 
 ***
+Matrices are commonly used in MATLAB. To create a matrix that has multiple rows, it is the same as setting an array, but separate the rows with semicolons.
+
+`a = [1 3 5; 2 4 6; 7 8 10]`
+
+This would give you:
+
+![Matrices](https://user-images.githubusercontent.com/43451030/143685606-d0e88486-a425-4d90-8165-2fab7faf2424.PNG)
+
 
 
 ### Built-In Functions/Packages
@@ -204,8 +212,15 @@ Working with larger data sets in MATLAB can be dangerous as you may run out of m
 
 ### Personal Take
 ***
+In my opinion, I think MATLAB can be useful when it comes to mathematical operations and graphing. However, I don't think it is the most ideal language to have students be introduced to coding by. I started off in engineering therefore learned MATLAB first, but I think it makes a lot more sense to have students learn Python instead for two reasons.
 
+The first reason is that I think when we use MATLAB in school, its more for functional purposes than it is object oriented programming. Now although functional may be useful to learn, I think making sure an introductory coding class touches on the idea of OOP wouldn't be a bad idea. Second reason being that MATLAB requires an expensive membership and isn't as common as other languages. Python or Java are free and commonly used across companies so I think it would be more useful to have knowledge programming in either Python or Java over MATLAB.
 
+I'm personally not a huge fan of working with MATLAB just because I prefer Java or Python, but I don't mind it in terms of the languages syntax. I would put MATLAB before Racket since MATLAB seems to be a bit more clear on the purpose of its functionality and has cleaner syntax. My personal order from best(1) language to least(4) based on all four languages we touched on would go:
+1. Python
+2. JavaScript
+3. MATLAB
+4. Racket
 
 ### Helpful Learning Resources
 ***
