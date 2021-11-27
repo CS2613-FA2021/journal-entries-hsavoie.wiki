@@ -85,13 +85,78 @@ In addition to if statements, MATLAB also supports switch statements.
 
 ### Loops
 ***
-https://www.uwyo.edu/ceas/resources/current-students/classes/esig%20help/Windows%20Help%20Files/MatLab/Loop%20Types.pdf
+MATLAB supports for and while loops. These loops can be nested and also ended by using the term 'break' or continued using the term 'continue'. You can view more details [here](https://www.uwyo.edu/ceas/resources/current-students/classes/esig%20help/Windows%20Help%20Files/MatLab/Loop%20Types.pdf).
 
+Example of a simple **for **loop:
+
+`loopValues = [4 5 6];`
+
+`for n = 1:3`
+
+`    disp(loopValues(n))`
+
+`end` 
+
+displays: 4 5 6
  
 
 ### Graphing
 ***
-https://www.mathworks.com/help/matlab/creating_plots/using-high-level-plotting-functions.html
+MATLAB comes in handy for graphing. Here are some examples of graphs you can make:
+
+**Scatter Plot**
+
+`x = linspace(0,5,100);`
+
+`y = x + (rand(1,100) * 2);  `
+
+`scatter(x,y);`
+
+
+**Line Graph**
+
+`xL1 = 0:3:10;`
+
+`yL1 = sin(xL1)+5;`
+
+`plot(xL1,yL1);`
+
+`xL2 = 0:3:10;`
+
+`yL2 = cos(xL2)+5;`
+
+`plot(xL1,yL1,xL2,yL2);`
+
+`plot(xL1,yL1,'r--o',xL2,yL2,'b:*');`
+
+
+**Pie Chart**
+
+`xP = [1 1 2 1];`
+
+`pie(xP);`
+
+`explode = [0 1 0 0];`
+
+`labels = {'Cat1','Cat2','Cat3', 'Cat4'};`
+
+`pie(xP,explode, labels)`
+
+
+**Bar Graph**
+
+`xB1 = categorical({'Small','Medium','Large','Extra Large'});`
+
+`yB1 = [10 21 33 52];`
+
+`bar(xB1,yB1);`
+
+`xB2 = [1990 2000 2010];`
+
+`yB2 = [15 20 -5; 10 -17 21; -10 5 15];`
+
+`bar(xB2,yB2,'stacked')`
+
 
 
 
