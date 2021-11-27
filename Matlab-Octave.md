@@ -51,9 +51,15 @@ Finally there is a custom binary function labeled **bsxfun** which you can apply
 
 ### Syntax
 ***
-First thing to note is that MATLAB runs on its own software. This is a relatively expensive subscription, but the tool has everything you need. You run your program right within MATLAB itself. **(Insert Photos)**
+First thing to note is that MATLAB runs on its own software. This is a relatively expensive subscription, but the tool has everything you need. You run your program right within MATLAB itself. 
 
-MATLAB environment behaves like a super-complex calculator. You can even enter commands at the >> command prompt. Once you give MATLAB a command, it is executed right away as it is an interpreted environment. **(INSERT IMAGE OF QUICK MATH B) )**
+![MATLAB look](https://user-images.githubusercontent.com/43451030/143685378-7a2110e2-ed95-4eb3-b131-ad6f2b9dbdc4.PNG)
+
+
+MATLAB environment behaves like a super-complex calculator. You can even enter commands at the >> command prompt. Once you give MATLAB a command, it is executed right away as it is an interpreted environment.
+
+![MATLAB Math](https://user-images.githubusercontent.com/43451030/143685305-5c50fb9a-706e-4f94-826a-934f4b0f9916.PNG)
+
 
 https://www.tutorialspoint.com/matlab/matlab_syntax.htm
 
@@ -112,6 +118,9 @@ MATLAB comes in handy for graphing. Here are some examples of graphs you can mak
 
 `scatter(x,y);`
 
+![Scatter Plot](https://user-images.githubusercontent.com/43451030/143685282-b2c15242-aee2-4bff-a4c2-0c3072e53151.PNG)
+
+
 
 **Line Graph**
 
@@ -129,6 +138,9 @@ MATLAB comes in handy for graphing. Here are some examples of graphs you can mak
 
 `plot(xL1,yL1,'r--o',xL2,yL2,'b:*');`
 
+![Line Graph](https://user-images.githubusercontent.com/43451030/143685249-af08ec66-e0fb-48fe-84bd-e10e7a17aa39.PNG)
+
+
 
 **Pie Chart**
 
@@ -141,6 +153,9 @@ MATLAB comes in handy for graphing. Here are some examples of graphs you can mak
 `labels = {'Cat1','Cat2','Cat3', 'Cat4'};`
 
 `pie(xP,explode, labels)`
+
+![Pie Chart](https://user-images.githubusercontent.com/43451030/143685270-d7e8fe23-ff6c-45c8-bd89-20eadd123e86.PNG)
+
 
 
 **Bar Graph**
@@ -157,6 +172,7 @@ MATLAB comes in handy for graphing. Here are some examples of graphs you can mak
 
 `bar(xB2,yB2,'stacked')`
 
+![Bar Chart](https://user-images.githubusercontent.com/43451030/143685196-fbfc41cc-9b78-4765-a1c2-342a9228857e.PNG)
 
 
 
