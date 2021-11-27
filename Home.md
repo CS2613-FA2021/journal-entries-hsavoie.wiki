@@ -6,4 +6,4 @@ Welcome to Hailey's journal wiki!
 
 ## [Racket](https://github.com/CS2613-FA2021/journal-entries-hsavoie/wiki/Racket)
 
-## [Matlab/Octave](https://github.com/CS2613/journal-entries-haileysavoie/wiki/Matlab-Octave)
+## [Matlab/Octave](https://github.com/CS2613-FA2021/journal-entries-hsavoie/wiki/Matlab-Octave)
